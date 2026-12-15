@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.ruff_cache/
+.DS_Store
+comparison/
+register.csv

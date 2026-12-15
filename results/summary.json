@@ -1,0 +1,401 @@
+{
+  "audit": {
+    "2025-06-30": {
+      "included": 2751,
+      "scope": 585,
+      "ambiguous company period": 48,
+      "totals": 18,
+      "empty value band": 12,
+      "outside filing window": 402,
+      "implausible mean": 1
+    },
+    "2025-12-31": {
+      "outside filing window": 286,
+      "included": 3058,
+      "scope": 293,
+      "empty value band": 11,
+      "ambiguous company period": 12,
+      "totals": 7,
+      "implausible mean": 6
+    },
+    "2026-06-30": {
+      "included": 3152,
+      "scope": 272,
+      "implausible mean": 13,
+      "empty value band": 9,
+      "ambiguous company period": 12,
+      "totals": 3,
+      "outside filing window": 137
+    }
+  },
+  "train": 2517,
+  "test": 2754,
+  "repeated": 2288,
+  "eligible_unmatched": 304,
+  "seed": 60421,
+  "models": {
+    "1": {
+      "raw count": {
+        "weight": 0,
+        "offset": 0,
+        "loss": 6.7166114473464065,
+        "mae": 6.7166114473464065,
+        "bias": -0.38769033165988864,
+        "shortfall_rate": 0.4807552650689906,
+        "mean_shortfall": 3.5521508895031477,
+        "mean_excess": 3.1644605578432587
+      },
+      "raw value": {
+        "weight": 1,
+        "offset": 0,
+        "loss": 5.042206175534286,
+        "mae": 5.042206175534286,
+        "bias": -0.19270744814100932,
+        "shortfall_rate": 0.4887436456063907,
+        "mean_shortfall": 2.6174568118376476,
+        "mean_excess": 2.424749363696638
+      },
+      "adjusted count": {
+        "weight": 0.0,
+        "offset": -0.09754922216604767,
+        "loss": 6.711333495836754,
+        "mae": 6.711333495836754,
+        "bias": -0.4747195396707743,
+        "shortfall_rate": 0.4891067538126362,
+        "mean_shortfall": 3.593026517753765,
+        "mean_excess": 3.11830697808299,
+        "blend_minus_comparator": -1.7557392023670575,
+        "ci95": [
+          -2.033922303785825,
+          -1.4884274957686925
+        ]
+      },
+      "adjusted value": {
+        "weight": 1.0,
+        "offset": 0.0,
+        "loss": 5.042206175534286,
+        "mae": 5.042206175534286,
+        "bias": -0.19270744814100932,
+        "shortfall_rate": 0.4887436456063907,
+        "mean_shortfall": 2.6174568118376476,
+        "mean_excess": 2.424749363696638,
+        "blend_minus_comparator": -0.08661188206458853,
+        "ci95": [
+          -0.13892086989396188,
+          -0.032561809810652355
+        ]
+      },
+      "blend": {
+        "weight": 0.85,
+        "offset": -0.09638955383952208,
+        "loss": 4.955594293469698,
+        "mae": 4.955594293469698,
+        "bias": -0.31148833727671116,
+        "shortfall_rate": 0.47893972403776325,
+        "mean_shortfall": 2.633541315373204,
+        "mean_excess": 2.322052978096493
+      },
+      "local count": {
+        "weight": null,
+        "offset": null,
+        "loss": 6.557512261905329,
+        "mae": 6.557512261905329,
+        "bias": -2.503787049173843,
+        "shortfall_rate": 0.555918663761801,
+        "mean_shortfall": 4.530649655539586,
+        "mean_excess": 2.026862606365743,
+        "blend_minus_comparator": -1.601917968435632,
+        "ci95": [
+          -1.8851868007702564,
+          -1.32019549026666
+        ]
+      }
+    },
+    "2": {
+      "raw count": {
+        "weight": 0,
+        "offset": 0,
+        "loss": 10.268762336849553,
+        "mae": 6.7166114473464065,
+        "bias": -0.38769033165988864,
+        "shortfall_rate": 0.4807552650689906,
+        "mean_shortfall": 3.5521508895031477,
+        "mean_excess": 3.1644605578432587
+      },
+      "raw value": {
+        "weight": 1,
+        "offset": 0,
+        "loss": 7.6596629873719335,
+        "mae": 5.042206175534286,
+        "bias": -0.19270744814100932,
+        "shortfall_rate": 0.4887436456063907,
+        "mean_shortfall": 2.6174568118376476,
+        "mean_excess": 2.424749363696638
+      },
+      "adjusted count": {
+        "weight": 0.0,
+        "offset": 0.7490143235015232,
+        "loss": 10.071701702961473,
+        "mae": 6.834546501591582,
+        "bias": 0.3602360988517999,
+        "shortfall_rate": 0.3743645606390704,
+        "mean_shortfall": 3.2371552013698914,
+        "mean_excess": 3.5973913002216906,
+        "blend_minus_comparator": -2.651492570342526,
+        "ci95": [
+          -3.0968667112725043,
+          -2.2214583269046595
+        ]
+      },
+      "adjusted value": {
+        "weight": 1.0,
+        "offset": 0.7947740883629564,
+        "loss": 7.484048565617,
+        "mae": 5.189635704609432,
+        "bias": 0.6008099825942959,
+        "shortfall_rate": 0.3478576615831518,
+        "mean_shortfall": 2.2944128610075682,
+        "mean_excess": 2.8952228436018643,
+        "blend_minus_comparator": -0.06383943299805342,
+        "ci95": [
+          -0.11583228987184607,
+          -0.012657535256440157
+        ]
+      },
+      "blend": {
+        "weight": 0.9,
+        "offset": 0.696378060377879,
+        "loss": 7.420209132618948,
+        "mae": 5.107843418535978,
+        "bias": 0.48311199037003927,
+        "shortfall_rate": 0.35039941902687,
+        "mean_shortfall": 2.3123657140829694,
+        "mean_excess": 2.7954777044530084
+      },
+      "local count": {
+        "weight": null,
+        "offset": null,
+        "loss": 9.988170809468388,
+        "mae": 6.770599523616994,
+        "bias": 0.3354569519142023,
+        "shortfall_rate": 0.3841684822076979,
+        "mean_shortfall": 3.2175712858513954,
+        "mean_excess": 3.553028237765597,
+        "blend_minus_comparator": -2.5679616768494404,
+        "ci95": [
+          -3.009428614892209,
+          -2.137238331256442
+        ]
+      }
+    },
+    "4": {
+      "raw count": {
+        "weight": 0,
+        "offset": 0,
+        "loss": 17.373064115855847,
+        "mae": 6.7166114473464065,
+        "bias": -0.38769033165988864,
+        "shortfall_rate": 0.4807552650689906,
+        "mean_shortfall": 3.5521508895031477,
+        "mean_excess": 3.1644605578432587
+      },
+      "raw value": {
+        "weight": 1,
+        "offset": 0,
+        "loss": 12.894576611047228,
+        "mae": 5.042206175534286,
+        "bias": -0.19270744814100932,
+        "shortfall_rate": 0.4887436456063907,
+        "mean_shortfall": 2.6174568118376476,
+        "mean_excess": 2.424749363696638
+      },
+      "adjusted count": {
+        "weight": 0.0,
+        "offset": 3.9169065951711426,
+        "loss": 15.295573478944547,
+        "mae": 8.231510470039467,
+        "bias": 3.5221351307694135,
+        "shortfall_rate": 0.21096586782861293,
+        "mean_shortfall": 2.3546876696350267,
+        "mean_excess": 5.876822800404441,
+        "blend_minus_comparator": -3.9437718209881556,
+        "ci95": [
+          -4.707680787914851,
+          -3.200643828675419
+        ]
+      },
+      "adjusted value": {
+        "weight": 1.0,
+        "offset": 2.790665319521035,
+        "loss": 11.391451874827382,
+        "mae": 6.112102807866965,
+        "bias": 2.5925367632266867,
+        "shortfall_rate": 0.20915032679738563,
+        "mean_shortfall": 1.7597830223201387,
+        "mean_excess": 4.352319785546826,
+        "blend_minus_comparator": -0.0396502168709895,
+        "ci95": [
+          -0.10933493555492332,
+          0.028998264310795732
+        ]
+      },
+      "blend": {
+        "weight": 0.91,
+        "offset": 2.7859902245477457,
+        "loss": 11.35180165795639,
+        "mae": 6.082977165148798,
+        "bias": 2.5704275032770703,
+        "shortfall_rate": 0.20806100217864923,
+        "mean_shortfall": 1.7562748309358642,
+        "mean_excess": 4.326702334212935
+      },
+      "local count": {
+        "weight": null,
+        "offset": null,
+        "loss": 14.76204561535083,
+        "mae": 8.379049402583561,
+        "bias": 4.12371859407205,
+        "shortfall_rate": 0.2178649237472767,
+        "mean_shortfall": 2.127665404255756,
+        "mean_excess": 6.251383998327806,
+        "blend_minus_comparator": -3.410243957394439,
+        "ci95": [
+          -4.160445817382964,
+          -2.681435567693546
+        ]
+      }
+    },
+    "9": {
+      "raw count": {
+        "weight": 0,
+        "offset": 0,
+        "loss": 35.133818563371584,
+        "mae": 6.7166114473464065,
+        "bias": -0.38769033165988864,
+        "shortfall_rate": 0.4807552650689906,
+        "mean_shortfall": 3.5521508895031477,
+        "mean_excess": 3.1644605578432587
+      },
+      "raw value": {
+        "weight": 1,
+        "offset": 0,
+        "loss": 25.98186067023547,
+        "mae": 5.042206175534286,
+        "bias": -0.19270744814100932,
+        "shortfall_rate": 0.4887436456063907,
+        "mean_shortfall": 2.6174568118376476,
+        "mean_excess": 2.424749363696638
+      },
+      "adjusted count": {
+        "weight": 0.0,
+        "offset": 10.378875337761514,
+        "loss": 23.881265659405972,
+        "mae": 12.748637954953455,
+        "bias": 9.965481028840326,
+        "shortfall_rate": 0.10530137981118373,
+        "mean_shortfall": 1.3915784630565644,
+        "mean_excess": 11.35705949189689,
+        "blend_minus_comparator": -5.7547235962296135,
+        "ci95": [
+          -7.17177917938008,
+          -4.379712010659141
+        ]
+      },
+      "adjusted value": {
+        "weight": 1.0,
+        "offset": 6.745881353270402,
+        "loss": 18.242160525877306,
+        "mae": 8.878777728254741,
+        "bias": 6.537932028849099,
+        "shortfall_rate": 0.10602759622367465,
+        "mean_shortfall": 1.1704228497028208,
+        "mean_excess": 7.708354878551921,
+        "blend_minus_comparator": -0.11561846270095003,
+        "ci95": [
+          -0.24579363516673225,
+          0.011306027224042595
+        ]
+      },
+      "blend": {
+        "weight": 0.9,
+        "offset": 6.879993627621715,
+        "loss": 18.12654206317636,
+        "mae": 8.94813500468746,
+        "bias": 6.653533240065236,
+        "shortfall_rate": 0.10530137981118373,
+        "mean_shortfall": 1.1473008823111124,
+        "mean_excess": 7.800834122376346
+      },
+      "local count": {
+        "weight": null,
+        "offset": null,
+        "loss": 22.198818593507138,
+        "mae": 11.857958263807808,
+        "bias": 9.272743181382975,
+        "shortfall_rate": 0.1111111111111111,
+        "mean_shortfall": 1.2926075412124165,
+        "mean_excess": 10.565350722595392,
+        "blend_minus_comparator": -4.072276530330782,
+        "ci95": [
+          -5.492483567744964,
+          -2.6839594023932003
+        ]
+      }
+    }
+  },
+  "cross_section": {
+    "n": 3152,
+    "gap_median": 0.0,
+    "at_least_10_above": 291,
+    "at_least_10_below": 239,
+    "above_even_with_rounding": 268,
+    "below_even_with_rounding": 211
+  },
+  "subgroups": {
+    "seen in calibration": {
+      "n": 2288,
+      "raw count 1x": 6.695706407161882,
+      "raw value 1x": 4.990860258948408,
+      "adjusted count 1x": 6.688841866595692,
+      "adjusted value 1x": 4.990860258948408,
+      "blend 1x": 4.923792513508143,
+      "local count 1x": 6.444161577662616
+    },
+    "new to calibration": {
+      "n": 466,
+      "raw count 1x": 6.819252503016342,
+      "raw value 1x": 5.294308014908722,
+      "adjusted count 1x": 6.821764499492448,
+      "adjusted value 1x": 5.294308014908722,
+      "blend 1x": 5.111736938431147,
+      "local count 1x": 7.114049527028356
+    },
+    "prior payments >= 1m": {
+      "n": 2640,
+      "raw count 1x": 6.459157599035275,
+      "raw value 1x": 4.728458249884248,
+      "adjusted count 1x": 6.454649398482586,
+      "adjusted value 1x": 4.728458249884248,
+      "blend 1x": 4.63852584656483,
+      "local count 1x": 6.386852655131679
+    },
+    "prior payments < 1m": {
+      "n": 114,
+      "raw count 1x": 12.678700566130505,
+      "raw value 1x": 12.307947611640403,
+      "adjusted count 1x": 12.655596802985915,
+      "adjusted value 1x": 12.307947611640403,
+      "blend 1x": 12.298232011266624,
+      "local count 1x": 10.509629471400402
+    },
+    "prior gap >= 10 pp absolute": {
+      "n": 453,
+      "raw count 1x": 18.01904350138665,
+      "raw value 1x": 10.511414728721608,
+      "adjusted count 1x": 18.01753611826267,
+      "adjusted value 1x": 10.511414728721608,
+      "blend 1x": 10.234513081940975,
+      "local count 1x": 16.981443013000217
+    }
+  }
+}
