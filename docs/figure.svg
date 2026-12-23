@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 375" role="img" aria-labelledby="t d">
+<title id="t">Payment count and value in report 116557</title>
+<desc id="d">1% of payments accounted for 82.17% of total value after 60 days.</desc>
+<rect width="960" height="375" fill="#f8f6ef"/>
+<g font-family="Arial,sans-serif" fill="#142e31">
+<text x="42" y="44" font-size="16" letter-spacing="2">POUND DAYS   /   REPORT 116557   /   FEB–JUL 2026</text>
+<text x="42" y="103" font-size="42" font-family="Georgia,serif">21 days per payment. At least 54.30 per pound.</text>
+<text x="42" y="172" font-size="23">Count</text>
+<rect x="140.000" y="146" width="570.000" height="38" fill="#006961"/>
+<rect x="710.000" y="146" width="24.000" height="38" fill="#daa240"/>
+<rect x="734.000" y="146" width="6.000" height="38" fill="#aa3f24"/>
+<text x="915" y="172" font-size="22" text-anchor="end">1% at 61+</text>
+<text x="42" y="242" font-size="23">Value</text>
+<rect x="140.000" y="216" width="26.002" height="38" fill="#006961"/>
+<rect x="166.002" y="216" width="80.958" height="38" fill="#daa240"/>
+<rect x="246.961" y="216" width="493.039" height="38" fill="#aa3f24"/>
+<text x="915" y="242" font-size="22" text-anchor="end">82.17% at 61+</text>
+<rect x="140" y="297" width="18" height="18" fill="#006961"/><text x="168" y="313" font-size="19">0–30 days</text>
+<rect x="361" y="297" width="18" height="18" fill="#daa240"/><text x="389" y="313" font-size="19">31–60 days</text>
+<rect x="568" y="297" width="18" height="18" fill="#aa3f24"/><text x="596" y="313" font-size="19">61+ days</text>
+<text x="42" y="353" font-size="15">Palo Alto Networks (UK) Limited   /   DBT payment practices register   /   Muhammad Mehdi</text></g></svg>
