@@ -25,12 +25,14 @@ details{margin-top:22px}summary{cursor:pointer;font-weight:600}table{width:100%;
 footer{padding-top:18px;padding-bottom:36px;border-top:1px solid #80949d;font-size:14px}
 @media(max-width:770px){.workspace,.analysis{display:block}aside{margin-top:22px}.hero{padding:28px 0}header{font-size:14px}.search{grid-template-columns:1fr 1fr}.search input{grid-column:1/-1}.line{gap:4px}.line b{font-size:16px}td,th{font-size:12px}h1{font-size:42px}.analysis table{margin-top:20px}aside{padding:18px}.calc{gap:8px}.label,small{font-size:11px}}
 @media print{.search,#hits,.lookup,button{display:none}body{font-size:12px}.hero{padding:12px 0}h1{font-size:34px}*{print-color-adjust:exact}}
+.views{display:flex;flex-wrap:wrap;gap:8px 22px;max-width:1180px;margin:auto;padding:15px 5%;font:600 15px/1.45 system-ui,sans-serif;align-items:center;border-bottom:1px solid #bdcbc8}.views strong{border-bottom:3px solid #006961}.views a{color:#005f59;text-underline-offset:4px}.paired{font:15px/1.5 system-ui,sans-serif;padding:14px;background:#e4f0ed;margin:14px 0;color:#142e31}.paired a{color:#005f59}
 </style>
 <header><strong>After Sixty</strong><small>UK trade credit &nbsp; / &nbsp; Muhammad Mehdi</small></header>
+<nav class="views" aria-label="Study views"><strong aria-current="page">Cash after 60 days</strong><a id="duration" href="pound-days/index.html">Wait per pound</a></nav>
 <main>
 <section class="hero">
 <h1>How much money changes hands <em>after day 60?</em></h1>
-<p>A small share of invoices can account for a large share of cash. Compare a buyer’s payment record with what happened six months later.</p>
+<p>A small share of invoices can account for a large share of cash. Compare a buyer’s payment record with the next six months, then check how long the average pound had to wait.</p>
 </section>
 <label class="label lookup" for="search">Find a company by name or number</label>
 <div class="search"><input type="search" id="search" autocomplete="off" placeholder="Search the matched sample"><button id="example">Vospers</button><button id="counter">Hachette UK</button></div>
@@ -41,7 +43,7 @@ footer{padding-top:18px;padding-bottom:36px;border-top:1px solid #80949d;font-si
 <h2 id="company" aria-live="polite"></h2>
 <p class="muted">Payments made 61 days or more after invoice receipt. Agreed terms can be longer than 60 days.</p>
 <div class="figure" id="plot"></div>
-<p id="story"></p>
+<p id="story"></p><div class="paired" id="related"></div>
 <details><summary>Check the reported amounts</summary>
 <table><thead><tr><th>Paid in</th><th>Jul–Dec 2025</th><th>Jan–Jun 2026</th></tr></thead><tbody id="amounts"></tbody></table>
 <div class="line"><a id="prior">Prior filing ↗</a><a id="actual">Outcome filing ↗</a></div>
@@ -99,6 +101,16 @@ function show(item){
   const [id,b,c] = item;
   put('company',b.name);put('number','Company '+id);
   $('link').href='#'+id;
+  const related=$('related');related.replaceChildren();
+  const path='pound-days/index.html';
+  $('duration').href=path+(c.duration?'#'+c.id:b.duration?'#'+b.id:'#search');
+  related.append('Minimum wait per pound · ');
+  for(const [label,record] of [['Jul–Dec 2025',b],['Jan–Jun 2026',c]]){
+    if(record===c)related.append(' / ');
+    if(!record.duration){related.append(label+' outside the timing sample');continue}
+    const link=document.createElement('a');link.href=path+'#'+record.id;
+    link.textContent=label;related.append(link);
+  }
   $('plot').replaceChildren();
   const forecast=estimate(models[1],b);
   const bars=[b.count,b.value,forecast,c.value];

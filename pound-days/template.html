@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en-GB">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pound Days · The gap between invoices and cash | Muhammad Mehdi</title>
+<title>After Sixty · Wait per pound | Muhammad Mehdi</title>
 <meta name="description" content="Search 14,863 UK payment reports. Test how much longer each pound had to wait than the published payment average.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#142e31;font:17px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-main,header,footer{max-width:1160px;margin:auto;padding:0 5%}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+main,header,footer{max-width:1180px;margin:auto;padding:0 5%}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header{padding-block:24px}.logo,h1,h2,big{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.03;margin:0}
 .logo{font-size:31px}.logo span,em{color:#a43e20}a{color:#005f59;text-underline-offset:4px}nav{display:flex;gap:20px;font-size:15px}h1{font-size:clamp(42px,6.5vw,82px);margin:22px 0}h2{font-size:clamp(28px,3.7vw,49px);margin:14px 0;overflow-wrap:anywhere}
 section,footer{padding-block:36px;border-top:1px solid #879592}.hero{border-top:3px solid}.caps{font:700 12px/1.6 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
@@ -22,11 +22,13 @@ button:disabled{opacity:.45;cursor:auto}#list{margin:12px 0}.row{width:100%;disp
 summary{cursor:pointer;color:#005f59;font-weight:600}details{margin-top:22px}code{overflow-wrap:anywhere}
 @media(max-width:730px){.flex,.inputs{grid-template-columns:1fr;gap:15px}.stats{gap:12px;font-size:13px}.stats big{font-size:34px}body{font-size:16px}.row{grid-template-columns:minmax(0,1fr) 85px 69px;font-size:13px;gap:5px;padding-inline:0}figure,.call{padding:15px}table{font-size:13px}section{padding-block:26px}.logo{font-size:26px}header{padding-block:16px}nav{gap:12px;font-size:14px}input,select{font-size:16px}}
 @media print{nav,#search,button{display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+.views{display:flex;flex-wrap:wrap;gap:8px 22px;max-width:1180px;margin:auto;padding:15px 5%;font:600 15px/1.45 system-ui,sans-serif;align-items:center;border-bottom:1px solid #bdcbc8}.views strong{border-bottom:3px solid #006961}.views a{color:#005f59;text-underline-offset:4px}.paired{font:15px/1.5 system-ui,sans-serif;padding:14px;background:#e4f0ed;margin:14px 0;color:#142e31}.paired a{color:#005f59}
 </style>
-<header><div class="logo">Pound<span> Days</span></div><nav><a href="#search">Find a filing</a><a href="https://github.com/mehdipanjwani7-glitch/pound-days/blob/main/METHODS.md">Methods</a></nav></header>
+<header><strong style="font:italic bold 25px Georgia">After Sixty</strong><nav><a href="#search">Find a filing</a><a href="https://github.com/mehdipanjwani7-glitch/invoice-exposure/blob/main/pound-days/METHODS.md">Methods</a></nav></header>
+<nav class="views" aria-label="Study views"><a id="forecast" href="../index.html">Cash after 60 days</a><strong aria-current="page">Wait per pound</strong></nav>
 <main>
 <section class="hero">
-<div class="caps">Working capital research &nbsp; / &nbsp; 23 December 2026</div>
+<div class="caps">Pound Days · Working capital research &nbsp; / &nbsp; 23 December 2026</div>
 <h1>21 days per payment.<br><em>At least 54 per pound.</em></h1>
 <p>Both describe the <a href="#116557">same six months</a> at Palo Alto Networks (UK) Limited. The company reported paying 95% of invoices within 30 days. More than 82% of the money went out after day 60.</p>
 <p>For a supplier planning cash flow, the size of a payment matters. UK filings give us enough information to calculate a minimum wait per pound, even without individual invoice dates.</p>
@@ -36,7 +38,7 @@ summary{cursor:pointer;color:#005f59;font-weight:600}details{margin-top:22px}cod
 <section id="detail" tabindex="-1">
 <div class="line"><span class="caps" id="number"></span><a id="source">Open government filing ↗</a></div>
 <h2 id="company"></h2>
-<div id="dates"></div><div id="periods" aria-label="Other eligible reports for this company"></div>
+<div id="dates"></div><div class="paired" id="comparison"></div><div id="periods" aria-label="Other eligible reports for this company"></div>
 <div class="flex"><div><div class="call flex"><div><big id="days"></big>days per payment<br>reported mean</div><div><big id="minimum"></big>days per pound<br>minimum</div></div>
 <p id="read"></p><p id="size"></p><p class="note">The filing covers payments made. Contract terms vary. A long wait alone does not establish a breach, an unpaid balance or how long a particular supplier waited.</p>
 </div>
@@ -62,7 +64,7 @@ summary{cursor:pointer;color:#005f59;font-weight:600}details{margin-top:22px}cod
 <div class="flex"><div><p>41 of 14,863 reports clear ten days. Moving up to 5% of the money between bands still leaves 29 clear. Taking just the latest eligible report for each company leaves 13 of 5,993 before that stress.</p>
 <p>Among 8,680 adjacent pairs, 27 start with a ten-day gap and 11 of those also clear it next time. Several pairs can come from one company.</p></div>
 <div><p>These cases are uncommon. The screen can miss large gaps because it assumes the earliest possible settlement. It cannot estimate national prevalence or recover the actual mean from an open-ended final band.</p>
-<p><a href="evidence.csv">Download all reports</a> · <a href="pairs.csv">Period pairs</a> · <a href="https://github.com/mehdipanjwani7-glitch/pound-days">Research and code</a></p></div></div></section>
+<p><a href="evidence.csv">Download all reports</a> · <a href="pairs.csv">Period pairs</a> · <a href="https://github.com/mehdipanjwani7-glitch/invoice-exposure">Research and code</a></p></div></div></section>
 </main><footer><span>Muhammad Mehdi · Accounting &amp; Finance</span><span>Contains <a href="https://check-payment-practices.service.gov.uk/export/">DBT data</a> under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</span></footer>
 <script id="data" type="application/json">@@DATA@@</script>
 <script>
@@ -78,6 +80,10 @@ function show(id,scroll){
  write('number',co+' / Report '+id);write('company',name);write('dates',start+' to '+end);
  el('source').href='https://check-payment-practices.service.gov.uk/report/'+id;
  el('periods').replaceChildren(...rows.filter(o=>o[1]===co).map(o=>{const btn=item('button','To '+o[4]);btn.setAttribute('aria-current',String(o===r));btn.onclick=()=>visit(o[0]);return btn}));
+ const box=el('comparison');box.replaceChildren();
+ el('forecast').href='../index.html'+(r[15]?'#'+co:'');
+ if(r[15]){const link=item('a','Compare this buyer’s cash after 60 days');link.href=el('forecast').href;box.append(link)}
+ else box.textContent='This filing is outside the matched forecast sample.';
  write('days',d);write('minimum',min.toFixed(2));
  write('read',gap>0?'Even with rounding allowances, each pound waited at least '+gap.toFixed(2)+' days longer on average than each payment.':'The floor does not establish a positive gap to two decimal places. The true average per pound could be higher.');
  write('size',ratio>=1.01?'The average payment after day 60 was at least '+ratio.toFixed(2)+' times as large as the average paid by day 60.':'');

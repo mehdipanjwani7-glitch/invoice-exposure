@@ -1,6 +1,7 @@
 """Generate a self-contained research explorer from the locked extract."""
 
 import json
+import sys
 from pathlib import Path
 
 from figure import render
@@ -9,6 +10,10 @@ from study import run
 
 def build():
     stats, rows = run()
+    sys.path.insert(0, str(Path("..").resolve()))
+    from links import join
+
+    shared = join(Path(".."))
     render(next(r for r in rows if r["id"] == "116557"))
     fields = [
         "id",
@@ -27,7 +32,7 @@ def build():
         "gap_days",
         "size_floor",
     ]
-    data = [[r[k] for k in fields] for r in rows]
+    data = [[r[k] for k in fields] + [r["id"] in shared] for r in rows]
     blob = json.dumps(data, ensure_ascii=True, separators=(",", ":")).replace(
         "<", "\\u003c"
     )
@@ -39,7 +44,7 @@ def build():
         or stats["all"]["survive_5pct"] != 29
     ):
         raise ValueError("Update editorial analysis for a changed dataset")
-    Path("docs/index.html").write_text(
+    Path("../docs/pound-days/index.html").write_text(
         template.replace("@@DATA@@", blob), encoding="utf8"
     )
 

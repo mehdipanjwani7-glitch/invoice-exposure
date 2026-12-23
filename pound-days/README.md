@@ -1,10 +1,12 @@
-# Pound Days
+# After Sixty · Pound Days
+
+[Return to the combined trade credit study](../README.md)
 
 **How much longer does the money wait than the average payment?**
 
-[Search the UK register snapshot](https://mehdipanjwani7-glitch.github.io/pound-days/) · [Read the methods](METHODS.md) · [Download the results](docs/evidence.csv) · [Inspect consecutive filings](docs/pairs.csv)
+[Search the UK register snapshot](https://mehdipanjwani7-glitch.github.io/invoice-exposure/pound-days/) · [Read the methods](METHODS.md) · [Download the results](../docs/pound-days/evidence.csv) · [Inspect consecutive filings](../docs/pound-days/pairs.csv)
 
-[![In one UK filing, 1% of payments represented 82.17% of pounds paid, all after day 60.](docs/figure.svg)](https://mehdipanjwani7-glitch.github.io/pound-days/#116557)
+[![In one UK filing, 1% of payments represented 82.17% of pounds paid, all after day 60.](../docs/pound-days/figure.svg)](https://mehdipanjwani7-glitch.github.io/invoice-exposure/pound-days/#116557)
 
 A supplier negotiating a large order sees an average payment time of 21 days. Can they use that number to forecast when the money arrives? In [this filing](https://check-payment-practices.service.gov.uk/report/116557), the average pound had to wait at least **54.30 days**. The company's [previous filing](https://check-payment-practices.service.gov.uk/report/109464) shows a similar pattern, with 20 days per payment and a minimum of 51.24 days per pound.
 
@@ -22,7 +24,7 @@ These are findings from self-reported filings. The comparison covers settled pay
 
 ## Try it on a customer
 
-1. Search the [explorer](https://mehdipanjwani7-glitch.github.io/pound-days/#search) by name or company number. Confirm the legal entity and period.
+1. Search the [explorer](https://mehdipanjwani7-glitch.github.io/invoice-exposure/pound-days/#search) by name or company number. Confirm the legal entity and period.
 2. Compare the green, gold and rust bands. Switch periods to see whether large payments repeatedly sit in the longest band.
 3. Where the difference matters, ask for settlement history on invoices comparable to the proposed order, including contract terms. Check the ledger before changing a credit limit.
 
@@ -40,16 +42,16 @@ Give the first band zero days and the others 31 and 61 days. Multiply each by po
 
 ## Reproduce the research
 
-Use Python 3.11 or newer from the repository root. The build, SQL replication and tests use only the standard library. No API key or internet connection is needed.
+First run [the combined build](../README.md#reproduce) at the repository root. For a timing-only rerun, use Python 3.11 or newer inside the `pound-days/` directory. The build, SQL replication and tests use only the standard library. No API key or internet connection is needed.
 
 ```sh
 python3 build.py
 python3 verify.py
 python3 -m unittest -v
-git diff --exit-code -- docs results.json
+git diff --exit-code -- ../docs/pound-days results.json
 ```
 
-Open `docs/index.html` directly. The snapshot and explorer work offline. The optional `python3 check_reports.py` uses curl to compare the 41 selected observations with their live DBT pages. All 41 matched on 23 December 2026. A future live report may change.
+Open `../docs/pound-days/index.html` directly. The snapshot and explorer work offline. The optional `python3 check_reports.py` uses curl to compare the 41 selected observations with their live DBT pages. All 41 matched on 23 December 2026. A future live report may change.
 
 [Source fields and SHA-256 digests](data/manifest.json) · [Frozen observations](data/reports.jsonl) · [Independent SQLite checks](verify.py) · [Tests](test_study.py)
 

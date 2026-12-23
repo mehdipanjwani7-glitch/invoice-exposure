@@ -42,7 +42,7 @@ def verify():
     from eligible window w as (partition by co order by e,s,id);
     """)
     rows = {r["id"]: r for r in db.execute("select * from tested")}
-    with open("docs/evidence.csv", newline="") as f:
+    with open("../docs/pound-days/evidence.csv", newline="") as f:
         seen = set()
         for v in csv.DictReader(f):
             i = v["id"]
@@ -104,7 +104,7 @@ def verify():
         (r["id"], r["next_id"])
         for r in db.execute("select * from tested where date(e,'+1 day')=next_start")
     }
-    with open("docs/pairs.csv") as f:
+    with open("../docs/pound-days/pairs.csv") as f:
         links = list(csv.DictReader(f))
     require(
         len(pairs) == len(links) == results["pairs"]

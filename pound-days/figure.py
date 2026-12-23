@@ -39,4 +39,4 @@ def render(r):
     parts.append(
         '<text x="42" y="353" font-size="15">Palo Alto Networks (UK) Limited   /   DBT payment practices register   /   Muhammad Mehdi</text></g></svg>'
     )
-    Path("docs/figure.svg").write_text("\n".join(parts) + "\n", encoding="utf8")
+    Path("../docs/pound-days/figure.svg").write_text("\n".join(parts) + "\n", encoding="utf8")

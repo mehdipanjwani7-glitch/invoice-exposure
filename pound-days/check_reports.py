@@ -31,7 +31,7 @@ def check(r, page):
 
 
 if __name__ == "__main__":
-    with Path("docs/evidence.csv").open() as f:
+    with Path("../docs/pound-days/evidence.csv").open() as f:
         reports = [r for r in csv.DictReader(f) if r["ten"] == "True"]
     errors = []
     for r in reports:

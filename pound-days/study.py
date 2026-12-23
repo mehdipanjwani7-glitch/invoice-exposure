@@ -175,7 +175,7 @@ def analyse(rows):
 
 def run():
     results, rows, pairs = analyse(load())
-    Path("docs").mkdir(exist_ok=True)
+    Path("../docs/pound-days").mkdir(exist_ok=True, parents=True)
     Path("results.json").write_text(json.dumps(results, indent=2) + "\n")
     for filename, records in [
         ("evidence", [{k: v for k, v in r.items() if k != "name"} for r in rows]),
@@ -192,7 +192,7 @@ def run():
             ],
         ),
     ]:
-        with open(f"docs/{filename}.csv", "w", newline="") as f:
+        with open(f"../docs/pound-days/{filename}.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(records[0]), lineterminator="\n")
             w.writeheader()
             w.writerows(records)
