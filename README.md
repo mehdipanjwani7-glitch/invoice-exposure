@@ -10,6 +10,8 @@ For [Vospers Motor House](https://check-payment-practices.service.gov.uk/report/
 
 The same shortcut in reverse can be expensive. [Hachette UK](https://check-payment-practices.service.gov.uk/report/105834) went from 21.63% of value beyond day 60 to [0.16%](https://check-payment-practices.service.gov.uk/report/112962). A buffer based on the earlier value would have been far too large. The examples illustrate different outcomes. Neither is evidence of a breach of payment terms.
 
+**[Could missing reports reverse the result?](RESEARCH.md)** Even the worst completion of all 304 missing outcomes leaves the prior-value rule ahead by 0.94 percentage points of mean absolute error.
+
 ## What the backtest found
 
 The study compares six ways to estimate the proportion of money paid beyond day 60. The rules were fitted on 2,517 matched UK companies across the two halves of 2025. The evaluation used the following period, January to June 2026, with 2,754 matched companies. The February information cutoff makes this an estimate during the period.

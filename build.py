@@ -1,6 +1,7 @@
 """Generate a self-contained browser edition with no external runtime."""
 
 import json
+from evidence import extension
 from pathlib import Path
 
 from study import run
@@ -21,6 +22,7 @@ def build():
     assert page.count("/*DATA*/") == 1
     out = Path("docs")
     out.mkdir(exist_ok=True)
+    page = page.replace("</main>", extension() + "</main>")
     (out / "index.html").write_text(
         page.replace("/*DATA*/", payload.replace("<", r"\u003c"))
     )

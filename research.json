@@ -1,0 +1,38 @@
+{
+  "second_half_2025": {
+    "n": 2751,
+    "matched": 2517,
+    "missing": 234,
+    "observed_gain": 1.38910973056002,
+    "lower": 0.746813741564057,
+    "upper": 1.7950904327867754,
+    "maximum_missing_influence": 0.5241383456113593
+  },
+  "first_half_2026": {
+    "n": 3058,
+    "matched": 2754,
+    "missing": 304,
+    "observed_gain": 1.6744052718121203,
+    "lower": 0.9388470159498465,
+    "upper": 2.0770536502179624,
+    "maximum_missing_influence": 0.5691033171340577
+  },
+  "returning": {
+    "n": 2517,
+    "matched": 2288,
+    "missing": 229,
+    "observed_gain": 1.704846148213474,
+    "lower": 1.0689841154559359,
+    "upper": 2.0304898512603367,
+    "maximum_missing_influence": 0.4807528679022002
+  },
+  "new": {
+    "n": 541,
+    "matched": 466,
+    "missing": 75,
+    "observed_gain": 1.52494448810762,
+    "lower": 0.33338476187068405,
+    "upper": 2.293691509693645,
+    "maximum_missing_influence": 0.9801533739114804
+  }
+}

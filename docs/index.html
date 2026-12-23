@@ -64,7 +64,11 @@ footer{padding-top:18px;padding-bottom:36px;border-top:1px solid #80949d;font-si
 <div><table><thead><tr><th>Input</th><th>Mean absolute error</th></tr></thead><tbody id="comparison"></tbody></table>
 <p class="muted">Each company counts once. Errors are in percentage points. The forecast uses equal costs. Only the funding scenario changes with the chosen penalty.</p></div>
 </section>
-</main>
+<section id="evidence" style="margin:32px 0;padding:22px 0;border-top:2px solid">
+    <small>Research note · fixed inputs</small><h2>Could missing reports reverse the result?</h2>
+    <p style="margin:12px 0">Gain in percentage points of mean absolute error from using prior payment values in place of counts. Both limits allow every missing share to range from 0 to 100%. ¹The last two rows split the 2026 comparison by presence in the first half of 2025.</p>
+    <div style="overflow:auto"><table style="width:100%;font-size:clamp(12px,2vw,16px)"><thead><tr><th>Window</th><th>Missing</th><th>Low</th><th>High</th></tr></thead><tbody><tr><td>Jul–Dec 2025</td><td>234</td><td>+0.75</td><td>+1.80</td></tr><tr><td>Jan–Jun 2026</td><td>304</td><td>+0.94</td><td>+2.08</td></tr><tr><td>Returning firms¹</td><td>229</td><td>+1.07</td><td>+2.03</td></tr><tr><td>New firms¹</td><td>75</td><td>+0.33</td><td>+2.29</td></tr></tbody></table></div>
+    <p style="margin-top:14px"><a href="https://github.com/mehdipanjwani7-glitch/invoice-exposure/blob/main/RESEARCH.md">Read the method and limitations ↗</a></p></section></main>
 <footer><span>Source · <a href="https://check-payment-practices.service.gov.uk/export/">UK payment practices register</a> · Crown copyright, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3.0</a></span><a href="https://github.com/mehdipanjwani7-glitch/invoice-exposure">Data &amp; code ↗</a></footer>
 <script>
 'use strict';
