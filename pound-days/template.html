@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pound Days · The gap between invoices and cash | Muhammad Mehdi</title>
+<meta name="description" content="Search 14,863 UK payment reports. Test how much longer each pound had to wait than the published payment average.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#142e31;font:17px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{max-width:1160px;margin:auto;padding:0 5%}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-block:24px}.logo,h1,h2,big{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.03;margin:0}
+.logo{font-size:31px}.logo span,em{color:#a43e20}a{color:#005f59;text-underline-offset:4px}nav{display:flex;gap:20px;font-size:15px}h1{font-size:clamp(42px,6.5vw,82px);margin:22px 0}h2{font-size:clamp(28px,3.7vw,49px);margin:14px 0;overflow-wrap:anywhere}
+section,footer{padding-block:36px;border-top:1px solid #879592}.hero{border-top:3px solid}.caps{font:700 12px/1.6 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+p{max-width:74ch;margin:12px 0}small,footer,.note{font-size:14px;color:#45585a}big{display:block;font-size:clamp(38px,5vw,64px)}
+.flex,.stats,.inputs{display:grid;grid-template-columns:1fr 1fr;gap:28px}.stats{grid-template-columns:repeat(3,1fr);border-top:1px solid #c5ccc2;margin-top:30px;padding-top:20px;font-size:15px}.stats big{color:#a43e20;margin-bottom:6px}
+.bar{height:32px;display:flex;background:#e1e1dc;overflow:hidden;margin:7px 0 20px}.bar>*{height:100%;background:#006961}.bar>:nth-child(2){background:#daa240}.bar>:last-child{background:#aa3f24}
+figure{margin:0;background:#fffefa;padding:24px;border:1px solid #d2d4ca}figcaption{font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:9px 0;border-bottom:1px solid #d2d4ca;text-align:right}th:first-child,td:first-child{text-align:left}
+tr:nth-child(1) td:first-child{color:#006961}tr:nth-child(3) td:first-child{color:#a43e20}
+.inputs{grid-template-columns:2fr 1fr 1fr;gap:14px;align-items:end}label{font-size:14px;font-weight:600}select,input,button{font:inherit;color:inherit;background:#fffefa;border:1px solid #879592;padding:11px;max-width:100%;border-radius:3px}select,input{display:block;width:100%;margin-top:5px;min-width:0}button{cursor:pointer}button:hover,button[aria-current=true]{background:#e2eeea}
+button:disabled{opacity:.45;cursor:auto}#list{margin:12px 0}.row{width:100%;display:grid;grid-template-columns:minmax(0,1fr) 120px 110px;gap:12px;padding:14px 8px;text-align:left;border:0;border-bottom:1px solid #c4ccc3;background:none;font-size:15px;align-items:center;overflow-wrap:anywhere}.row>:last-child{text-align:right}.row.head{font-weight:700;font-size:13px}
+#detail{scroll-margin:12px;border-top:3px solid}.call{background:#123638;color:white;padding:24px;margin:22px 0}.call big{color:#fed084;font-size:clamp(34px,4vw,49px);overflow-wrap:anywhere}
+#periods{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 24px;font-size:14px}
+summary{cursor:pointer;color:#005f59;font-weight:600}details{margin-top:22px}code{overflow-wrap:anywhere}
+@media(max-width:730px){.flex,.inputs{grid-template-columns:1fr;gap:15px}.stats{gap:12px;font-size:13px}.stats big{font-size:34px}body{font-size:16px}.row{grid-template-columns:minmax(0,1fr) 85px 69px;font-size:13px;gap:5px;padding-inline:0}figure,.call{padding:15px}table{font-size:13px}section{padding-block:26px}.logo{font-size:26px}header{padding-block:16px}nav{gap:12px;font-size:14px}input,select{font-size:16px}}
+@media print{nav,#search,button{display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><div class="logo">Pound<span> Days</span></div><nav><a href="#search">Find a filing</a><a href="https://github.com/mehdipanjwani7-glitch/pound-days/blob/main/METHODS.md">Methods</a></nav></header>
+<main>
+<section class="hero">
+<div class="caps">Working capital research &nbsp; / &nbsp; 23 December 2026</div>
+<h1>21 days per payment.<br><em>At least 54 per pound.</em></h1>
+<p>Both describe the <a href="#116557">same six months</a> at Palo Alto Networks (UK) Limited. The company reported paying 95% of invoices within 30 days. More than 82% of the money went out after day 60.</p>
+<p>For a supplier planning cash flow, the size of a payment matters. UK filings give us enough information to calculate a minimum wait per pound, even without individual invoice dates.</p>
+<div class="stats"><div><big>14,863</big>eligible reports across 5,993 companies</div><div><big>41</big>reports with a gap of at least 10 days after allowances</div><div><big>7</big>companies with the gap in consecutive periods</div></div>
+</section>
+<noscript>Use the evidence CSV below for the full results. Enable JavaScript for the explorer.</noscript>
+<section id="detail" tabindex="-1">
+<div class="line"><span class="caps" id="number"></span><a id="source">Open government filing ↗</a></div>
+<h2 id="company"></h2>
+<div id="dates"></div><div id="periods" aria-label="Other eligible reports for this company"></div>
+<div class="flex"><div><div class="call flex"><div><big id="days"></big>days per payment<br>reported mean</div><div><big id="minimum"></big>days per pound<br>minimum</div></div>
+<p id="read"></p><p id="size"></p><p class="note">The filing covers payments made. Contract terms vary. A long wait alone does not establish a breach, an unpaid balance or how long a particular supplier waited.</p>
+</div>
+<figure><div class="line"><b>By count</b><small id="countLabel"></small></div><div class="bar" id="counts" aria-hidden="true"></div>
+<div class="line"><b>By value</b><small id="cashLabel"></small></div><div class="bar" id="cash" aria-hidden="true"></div>
+<table><thead><tr><th>Days</th><th>Count</th><th>Paid (£)</th><th>Share</th></tr></thead><tbody id="bands"></tbody></table>
+<figcaption><p id="total"></p>Green, gold and rust follow the three time bands in order. Count percentages come from the filing. Value shares use the reported pounds.</figcaption></figure></div>
+<details><summary>Check the calculation</summary><p id="math"></p>
+<p>Assign every pound the earliest day in its band, using zero in the first. Reduce the two later totals by £1 each, never below zero, and increase the denominator by £3. Allow one extra day on the reported average. These choices deliberately weaken the comparison.</p>
+<p>The size comparison divides the average amount after 60 days by the average up to day 60. It allows the reported 61+ count share to rise by one percentage point and allows £1 error per band. It assumes a common set of positive payments.</p></details>
+</section>
+<section id="search">
+<div class="caps">Register explorer</div><h2>Check a trading partner</h2>
+<p>Search by registered name, company number or report ID. Select any row to inspect the filing. The gap is a lower bound after rounding allowances. A negative floor leaves the direction of the actual difference open.</p>
+<div class="inputs"><label>Company or report<input id="q" type="search" placeholder="e.g. 06851390" autocomplete="off"></label>
+<label>Minimum gap<select id="cut"><option value="">All reports</option><option>1</option><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option></select></label>
+<label>Value reassigned<select id="stress"><option value="0">None</option><option value="5">Up to 5%</option></select></label></div>
+<p class="note">Reassigning 5% of value between bands can lower the floor by at most 3.05 days. This stress applies to the list only. The filing view always shows the original figures.</p>
+<div class="line"><b role="status" id="matches"></b><span><button id="prev">Previous</button> <button id="next">Next</button></span></div>
+<div class="row head"><span>Company</span><span>Period end</span><span>Gap (d)</span></div><div id="list"></div>
+</section>
+<section><h2>What survives scrutiny?</h2>
+<div class="flex"><div><p>41 of 14,863 reports clear ten days. Moving up to 5% of the money between bands still leaves 29 clear. Taking just the latest eligible report for each company leaves 13 of 5,993 before that stress.</p>
+<p>Among 8,680 adjacent pairs, 27 start with a ten-day gap and 11 of those also clear it next time. Several pairs can come from one company.</p></div>
+<div><p>These cases are uncommon. The screen can miss large gaps because it assumes the earliest possible settlement. It cannot estimate national prevalence or recover the actual mean from an open-ended final band.</p>
+<p><a href="evidence.csv">Download all reports</a> · <a href="pairs.csv">Period pairs</a> · <a href="https://github.com/mehdipanjwani7-glitch/pound-days">Research and code</a></p></div></div></section>
+</main><footer><span>Muhammad Mehdi · Accounting &amp; Finance</span><span>Contains <a href="https://check-payment-practices.service.gov.uk/export/">DBT data</a> under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</span></footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),write=(id,t)=>el(id).textContent=t,fmt=x=>x.toLocaleString('en-GB'),pct=x=> (100*x).toFixed(2)+'%';
+const rows=JSON.parse(el('data').textContent),reports=new Map(rows.map(r=>[r[0],r]));
+function item(tag,t){const n=document.createElement(tag);n.textContent=t;return n}
+function bar(id,widths){el(id).replaceChildren(...widths.map(x=>{const s=item('span','');s.style.width=x+'%';return s}))}
+function visit(id){if(location.hash==='#'+id)show(id,true);else location.hash=id}
+function show(id,scroll){
+ const r=reports.get(id);if(!r)return;
+ const [,co,name,start,end,d,a,b,c,x,y,z,min,gap,ratio]=r,v=a+b+c;
+ write('number',co+' / Report '+id);write('company',name);write('dates',start+' to '+end);
+ el('source').href='https://check-payment-practices.service.gov.uk/report/'+id;
+ el('periods').replaceChildren(...rows.filter(o=>o[1]===co).map(o=>{const btn=item('button','To '+o[4]);btn.setAttribute('aria-current',String(o===r));btn.onclick=()=>visit(o[0]);return btn}));
+ write('days',d);write('minimum',min.toFixed(2));
+ write('read',gap>0?'Even with rounding allowances, each pound waited at least '+gap.toFixed(2)+' days longer on average than each payment.':'The floor does not establish a positive gap to two decimal places. The true average per pound could be higher.');
+ write('size',ratio>=1.01?'The average payment after day 60 was at least '+ratio.toFixed(2)+' times as large as the average paid by day 60.':'');
+ write('countLabel',z+'% after day 60');write('cashLabel',pct(c/v)+' after day 60');
+ bar('counts',[x,y,z]);bar('cash',[a,b,c].map(w=>100*w/v));
+ el('bands').replaceChildren(...[a,b,c].map((w,i)=>{const tr=item('tr','');for(const t of [['0–30','31–60','61+'][i],[x,y,z][i]+'%',fmt(w),pct(w/v)])tr.append(item('td',t));return tr}));
+ write('total','£'+fmt(v)+' paid across all bands.');
+ write('math','(31 × '+fmt(Math.max(0,b-1))+' + 61 × '+fmt(Math.max(0,c-1))+') ÷ '+fmt(v+3)+' gives a floor of '+min.toFixed(2)+' days, rounded down. Subtract '+(d+1)+' days to get '+gap.toFixed(2)+'.');
+ if(scroll){el('detail').focus({preventScroll:true});el('detail').scrollIntoView()}
+}
+let first=0,hits=[];
+function draw(){
+ write('matches',hits.length?(first+1)+'–'+Math.min(first+8,hits.length)+' of '+fmt(hits.length)+' filings':'No matching filings');
+ el('prev').disabled=!first;el('next').disabled=first+8>=hits.length;
+ el('list').replaceChildren(...hits.slice(first,first+8).map(([r,g])=>{const n=item('button','');n.className='row';n.append(item('span',r[2]),item('span',r[4]),item('span',(g/100).toFixed(2)));n.onclick=()=>visit(r[0]);return n}))
+}
+function filter(){
+ const q=el('q').value.trim().toLowerCase(),cut=el('cut').value,stress=el('stress').value*61;
+ first=0;hits=[];
+ for(const r of rows){const g=Math.round(r[13]*100)-stress;if(cut!==''&&g<100*Number(cut))continue;
+ if(!q||r[2].toLowerCase().includes(q)||r[0].includes(q)||r[1].toLowerCase().includes(q))hits.push([r,g])}
+ hits.sort((a,b)=>b[1]-a[1]||a[0][0].localeCompare(b[0][0]));draw()
+}
+el('prev').onclick=()=>{first-=8;draw()};el('next').onclick=()=>{first+=8;draw()};
+for(const id of ['q','cut','stress'])el(id).oninput=filter;
+window.addEventListener('hashchange',()=>show(location.hash.slice(1),true));
+const initial=location.hash.slice(1);show(reports.has(initial)?initial:'116557',reports.has(initial));filter();
+</script></html>

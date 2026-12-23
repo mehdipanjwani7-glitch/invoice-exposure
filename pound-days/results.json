@@ -1,0 +1,81 @@
+{
+  "asof": "2026-12-23",
+  "audit": {
+    "band mismatch": 84,
+    "below \u00a31m": 749,
+    "chronology": 51,
+    "duplicate window": 205,
+    "duration": 198,
+    "eligible": 14863,
+    "inconsistent count mean": 43,
+    "scope": 1225
+  },
+  "all": {
+    "n": 14863,
+    "above": 268,
+    "ten": 41,
+    "issuers_ten": 30,
+    "ten_with_size_10": 34,
+    "flip": 10,
+    "survive_5pct": 29
+  },
+  "latest": {
+    "n": 5993,
+    "above": 108,
+    "ten": 13,
+    "issuers_ten": 13,
+    "ten_with_size_10": 10,
+    "flip": 3,
+    "survive_5pct": 8
+  },
+  "pairs": 8680,
+  "first_ten": 27,
+  "both_ten": 11,
+  "repeat_companies": 7,
+  "sensitivity": {
+    "over_10m": {
+      "n": 12199,
+      "above": 214,
+      "ten": 39,
+      "issuers_ten": 28,
+      "ten_with_size_10": 32,
+      "flip": 10,
+      "survive_5pct": 27
+    },
+    "all_bands_positive": {
+      "n": 13417,
+      "above": 239,
+      "ten": 38,
+      "issuers_ten": 27,
+      "ten_with_size_10": 31,
+      "flip": 10,
+      "survive_5pct": 27
+    },
+    "early": {
+      "n": 7456,
+      "above": 150,
+      "ten": 26,
+      "issuers_ten": 21,
+      "ten_with_size_10": 23,
+      "flip": 6,
+      "survive_5pct": 19
+    },
+    "later": {
+      "n": 7407,
+      "above": 118,
+      "ten": 15,
+      "issuers_ten": 13,
+      "ten_with_size_10": 11,
+      "flip": 4,
+      "survive_5pct": 10
+    }
+  },
+  "thresholds": {
+    "1": 214,
+    "5": 99,
+    "10": 41,
+    "15": 23,
+    "20": 12,
+    "30": 3
+  }
+}

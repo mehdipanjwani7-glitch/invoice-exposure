@@ -1,0 +1,25 @@
+{
+  "source": "https://check-payment-practices.service.gov.uk/export/csv/",
+  "rows": 117445,
+  "selected": 17418,
+  "columns": [
+    "Report Id",
+    "Company number",
+    "Company",
+    "Policy Regime",
+    "Start date",
+    "End date",
+    "Filing date",
+    "Qualifying contracts in reporting period",
+    "Payments made in reporting period",
+    "Average time to pay",
+    "Total value invoices paid within 30 days",
+    "Total value invoices paid between 31 and 60 days",
+    "Total value invoices paid later than 60 days",
+    "% Invoices paid within 30 days",
+    "% Invoices paid between 31 and 60 days",
+    "% Invoices paid later than 60 days"
+  ],
+  "sha256": "08071de095c644ba2f9abb896a0143a1289b437864132a7312f8a7e20fe2a571",
+  "extract_sha256": "d72adefc319fefdad923ef6ee6a7fde3e851b58c5cc6371c3d031ea1ec5f4bd2"
+}
